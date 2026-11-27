@@ -372,3 +372,24 @@ body{background:#fff}
 .sbase,.sfill{display:inline-flex;gap:.1rem;flex:none}
 .sfill{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap}
 .srow svg{flex:none;width:1.7rem;height:1.7rem}.srow.sm svg{width:1rem;height:1rem}
+
+/* v9 (2026-11-27): invitations / wedding-website / ideas pages, copy-ready blocks */
+.page .lede,.page .block>p{max-width:60ch}
+.num-cards{list-style:none;counter-reset:n;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:1.2rem 0 1.5rem;padding:0}
+.num-cards li{counter-increment:n;position:relative;padding:1rem 1rem 1rem 3.4rem;border:1px solid var(--rule);border-radius:.8rem;background:#fff}
+.num-cards li::before{content:counter(n);position:absolute;left:1rem;top:1rem;width:1.7rem;height:1.7rem;display:grid;place-items:center;border-radius:50%;background:var(--evergreen);color:#fff;font-weight:700;font-size:.9rem}
+.num-cards b{display:block}.num-cards span{color:var(--mute);font-size:.95rem}
+.copy-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.9rem}
+.copy-list li,.copy-box{position:relative;border:1px solid var(--rule);border-radius:.8rem;padding:1.1rem 7rem 1.1rem 1.2rem;background:var(--cream)}
+.copy-list p,.copy-box p{margin:.2rem 0 0;max-width:none}.copy-box{margin-top:.8rem}
+.copy{position:absolute;right:1rem;top:1rem;font:inherit;font-weight:700;font-size:.88rem;padding:.4rem 1rem;border:1.5px solid var(--evergreen);border-radius:999px;background:#fff;color:var(--evergreen);cursor:pointer}
+.copy:hover{background:var(--evergreen);color:#fff}
+.block>.copy{position:static;margin-top:.8rem}
+.vcard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:1rem 0 0}
+.vcard div{padding:.8rem 1rem;border:1px solid var(--rule);border-radius:.7rem;background:#fff}
+.vcard dt{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gild-text);font-weight:700}.vcard dd{margin:.15rem 0 0;font-weight:600}
+.outline{list-style:none;counter-reset:o;margin:1.2rem 0 0;padding:0;border-left:3px solid var(--gild-soft)}
+.outline li{counter-increment:o;position:relative;padding:0 0 1.3rem 2.2rem}
+.outline li::before{content:counter(o);position:absolute;left:-1.1rem;top:0;width:1.9rem;height:1.9rem;display:grid;place-items:center;border-radius:50%;background:var(--gild-soft);color:var(--gild-text);font-weight:700;font-size:.85rem}
+.outline h3{font-size:1.15rem;margin-bottom:.15rem}.outline p{margin:0;color:var(--mute)}
+@media (max-width:640px){.num-cards,.vcard{grid-template-columns:1fr}.copy-list li,.copy-box{padding-right:1.2rem;padding-bottom:3.4rem}.copy{top:auto;bottom:.9rem}}

@@ -36,6 +36,7 @@
 <a class="callbar" href="tel:+15613202002">Call (561) 320-2002</a>
 <script>document.querySelectorAll('.js-email').forEach(function(a){var m=a.getAttribute('data-u')+'@'+a.getAttribute('data-d');var s=a.getAttribute('data-s');a.href='mailto:'+m+(s?'?subject='+encodeURIComponent(s):'');if(a.hasAttribute('data-show')){a.textContent=m;}});</script>
 <script>(function(){var p=document.getElementById('stole-panel');if(!p)return;var t=document.getElementById('stole-svg-title'),o=document.getElementById('stole-choice'),b=p.querySelectorAll('.swatch');b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.setAttribute('aria-pressed','false');});x.setAttribute('aria-pressed','true');p.style.setProperty('--stole',x.getAttribute('data-color'));var n=x.getAttribute('data-name');t.textContent='An officiant\'s stole in '+n.toLowerCase();o.textContent=n+' stole';});});})();</script>
+
 <script>(function(){var d=document.documentElement,r=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){return;}d.classList.add('js');var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});r.forEach(function(n){io.observe(n);});})();</script>
 </body>
 </html>
