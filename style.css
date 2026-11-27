@@ -437,3 +437,16 @@ background:radial-gradient(30rem 18rem at 100% 0,rgba(184,149,78,.22),transparen
 .timeline{grid-template-columns:repeat(auto-fit,minmax(12rem,1fr))}
 @media (max-width:860px){.phero,.split{grid-template-columns:1fr}.phero-art{order:-1}.art{max-width:15rem}.preview{position:static}.picks,.compose,.pickrow{grid-template-columns:1fr}}
 @media print{.site-head,.searchrow,.phero-art,.tools,.ask,.callbar,.site-foot{display:none}.sc{border:0}.sc:not([open])>*:not(summary){display:block}}
+
+/* v11 (2026-11-27): photo tiles; the graphic appears on hover, focus or tap */
+.g-tile{position:relative;overflow:hidden}
+.g-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;transition:opacity .35s ease;pointer-events:none}
+.has-photo:hover .g-photo,.has-photo:focus .g-photo,.has-photo:focus-within .g-photo{opacity:0}
+.has-photo{outline-offset:-3px}
+.has-photo::after{content:"";position:absolute;left:.7rem;bottom:.7rem;width:1.9rem;height:1.9rem;border-radius:50%;background:rgba(255,255,255,.9) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14' stroke='%2323463B' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center/1rem no-repeat;z-index:3;transition:opacity .2s}
+.has-photo:hover::after,.has-photo:focus::after{opacity:0}
+.portrait-sq img{width:100%;height:100%;object-fit:cover;border-radius:.5rem;display:block}
+.portrait-sq:has(img){background:none}
+.lostlinks{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.7rem;margin:1rem 0 0;padding:0}
+.lostlinks a{display:block;padding:1rem 1.1rem;border:1px solid var(--rule);border-radius:.8rem;background:#fff;text-decoration:none;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.lostlinks a:hover{border-color:var(--gild);box-shadow:var(--shadow)}
